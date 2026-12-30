@@ -82,4 +82,4 @@ Keep the page under 8 KB. Session logs, pull request detail and run results go i
 
 Repeat the step 5 search and show how many live copies are left. Then give the size before and after, where the archive is, and anything left undone.
 
-If you can start a fresh agent, give it the front page and five questions the old notes would have got wrong. Report its answers, including the wrong ones.
+If you can start a fresh agent, give it the front page and five questions the old notes would have got wrong. Ask it to list anything ambiguous too. Fix what it finds, and report its answers, including the wrong ones.
